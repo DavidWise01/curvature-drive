@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1263
+slug  : curvature-drive
+seal  : a4360441b03edc5b9cb590cc1567885cd11a4e8af252738fa37a020f97a124ec
+prev  : 70a2c06aa59e6458e2dab6402edd11da4e79ac80a176cb8a1c4c85f340059a29
+link  : aceb7ade300fdfb4cfd7115f1340d36af30888a4bd19ea810e1ffba5eb9e5aca
+head  : eff4338d5feb1c1a3d8b51b42f6042e41cc2c47f908ed6e326673243b18a5461
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
